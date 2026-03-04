@@ -1,6 +1,6 @@
 import asyncio
 import time
-from services.proxycurl_service import fetch_linkedin_profile
+from services.linkedin_service import fetch_linkedin_profile
 from services.claude_service import (
     analyze_target_psychology,
     analyze_sender_context,

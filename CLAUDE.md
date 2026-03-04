@@ -1,8 +1,16 @@
 # Project Context
-[What fun-outreach is, in 2-3 sentences. Be specific.]
+fun-outreach is an AI-powered outreach tool for B2B founders. Given a target LinkedIn URL,
+it researches the person's human psychology profile (not just their career), finds common
+ground with the user's own profile, and generates 3 psychologically-backed first messages
+designed to get a reply — not to sell anything. Goal: turn cold connections warm, at scale.
 
 # Stack
-[Your exact technologies and versions]
+- Backend: Python 3.12, FastAPI 0.115, Anthropic SDK 0.40, Apify Client (anchor/linkedin-profile-scraper), python-jose
+- Frontend: Next.js 16, React 19, TypeScript 5, Tailwind CSS 4
+- LinkedIn data: Apify (anchor/linkedin-profile-scraper actor) — NOT Proxycurl
+- AI: claude-sonnet-4-6 (psychology analysis + sender context), claude-opus-4-6 (message generation)
+- Auth: LinkedIn OAuth 2.0 (openid/profile/email scopes) + httpOnly JWT cookie (7-day expiry)
+- Tests: pytest + pytest-asyncio + respx (backend), vitest + @testing-library/react (frontend)
 
 # Quality Standards
 - All code must have error handling for edge cases
