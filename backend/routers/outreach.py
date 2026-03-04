@@ -3,7 +3,7 @@ from middleware.auth import require_auth
 from models.request_models import AnalyzeRequest
 from models.response_models import AnalyzeResponse, UserSession
 from services.analysis_pipeline import run_analysis
-from services.proxycurl_service import ProfileNotFoundError, ProxycurlRateLimitError
+from services.linkedin_service import ProfileNotFoundError, ProxycurlRateLimitError
 from services.claude_service import AnalysisFailedError
 
 router = APIRouter()
