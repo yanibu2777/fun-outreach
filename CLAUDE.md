@@ -21,4 +21,10 @@
 - After every code review: update patterns here
 - When an agent makes a mistake: add prevention rule
 
+# Workflow Rules
+- Always create a feature branch before starting work
+- Always write tests for new code (pytest for backend, vitest for frontend)
+- After /work completes, commit to the feature branch
+- Never commit directly to main
+
 # Learned Patterns
